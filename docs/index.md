@@ -2,9 +2,9 @@
 layout: home
 
 hero:
-  name: "AI 实践教程"
-  text: "跟着提示词，从零做出能跑的东西"
-  tagline: 每个教程都从一条提示词开始，到本机可运行的成品结束。全程留痕，可复现，可自查。
+  name: "AI 实战教程"
+  text: "用提示词把东西做出来"
+  tagline: 每步都有可复制的提示词和可验收的结果
   actions:
     - theme: brand
       text: 开始学习
@@ -14,10 +14,10 @@ hero:
       link: /courses/
 
 features:
-  - title: 💬 提示词即代码
-    details: 每一步都给出可直接粘贴的提示词，AI 负责实现，你负责判断结果对不对。
-  - title: 🔍 全程留痕
-    details: 关键结论都有实测输出、校验数据和失败记录，不接受「应该能跑」。
-  - title: 🧩 可拆可合
-    details: 每节独立成篇，按需取用；也可以从头到尾完整走一遍。
+  - title: 提示词可复制
+    details: 代码块就是发给 AI 的原文，整块粘贴就能用
+  - title: 结果可验收
+    details: 每节都写了完成标准，不靠感觉判断
+  - title: 过程可复现
+    details: 关键结论附实测输出，可以自己再跑一遍
 ---
