@@ -29,7 +29,7 @@ outline: [2, 3]
 下面附链接：
 https://www.workbuddy.cn/?fromSource=gwzcw.12100141.12100141.12100141&utm_medium=cpc&utm_id=gwzcw.12100141.12100141.12100141&msclkid=69f0658a5bf615a5dd190f2ea8149ff8
 推荐的模型：DeepSeek-V4.1Flash   GLM-5.3-Falsh
-![](/course-assets/01/img-07.jpg)
+![](/course-assets/01/img-01.jpg)
 
 操作时只需要直接复制提示词并根据本人的想法做出回应即可
 ## 一、借助AI将你的学习内容整理为md文件（可以将学习的教材、网络资源等直接发送总结）
@@ -481,7 +481,7 @@ web\index.html 已经能双击打开并显示题目。
 - 不要做数据库、登录、多用户、提交历史
 配置好后就会出现第一题，如果还是连接失败，可以让AI顺手修复即可，然后就可以都过bat文件启动并连接本地服务器了
 ```
-![](/course-assets/01/img-08.png)
+![](/course-assets/01/img-02.png)
 ## 六、连接真实判题
 将本地服务器与环境变量等连接，从而达到“真正跑一遍代码而非AI模拟的功能
 
@@ -582,15 +582,15 @@ score = 所有 AC 点的 points 之和（float，保留 1 位小数）
 ```
 这时就可以进行提交并判题了，根据答案的正确情况得分，下面给出全部正确、部分正确、编译错误的情况截图：
 
-![](/course-assets/01/img-09.png)
+![](/course-assets/01/img-03.png)
 
-![](/course-assets/01/img-10.png)
+![](/course-assets/01/img-04.png)
 
-![](/course-assets/01/img-11.png)
+![](/course-assets/01/img-05.png)
 
 ## 七、进程脱离对话
 因为此项目依据AI对话，因此对话大概率会占用进程而导致连接问题，所以要将进程脱离对话，从而实现自主的控制，减少报错。
-否则可能会出现如图情况：![](/course-assets/01/img-12.png)
+否则可能会出现如图情况：![](/course-assets/01/img-06.png)
 ```
 
 
@@ -789,7 +789,7 @@ score = 所有 AC 点的 points 之和（float，保留 1 位小数）
 ```
 
 当AI对出题要求足够熟练后，即可省略步骤（1），直接进行（2）以减少时间花费。
-![](/course-assets/01/img-13.jpg)
+![](/course-assets/01/img-07.jpg)
 ## 九、添加C/C++方向
 
 ### （1）数据层升级
@@ -959,7 +959,7 @@ C++：
 【技术限制】 - 只用原生 CSS 与原生 JS，禁止任何框架、预处理器、CSS-in-JS。 - 全部样式集中在一处，方便以后统一改。 - 组件规则里禁止出现裸十六进制色值、裸 px 间距，一律引用令牌。 - 不引入任何网络字体。 
 【完成前检查】 1. 全文件搜十六进制色值，只应出现在令牌定义块内。 2. 分别在浅色、深色下打开页面截图，文字与背景对比清晰、不刺眼。 3. 切到「紧凑」后行高变化、字号不变。 4. 刷新页面时没有白屏或闪色。 5. Tab 走一遍，焦点位置始终能看见。
 ```
-![](/course-assets/01/img-14.jpg)
+![](/course-assets/01/img-08.jpg)
 ### （2）顶栏导航
 
 ```
@@ -1027,7 +1027,7 @@ C++：
 - 得分为 0 时显示「还没开始」。
 - 纯键盘能从顶栏走遍所有卡片并进入。
 ```
-![](/course-assets/01/img-15.jpg)
+![](/course-assets/01/img-09.jpg)
 ### （4）题目列表
 
 ```
@@ -1060,7 +1060,7 @@ C++：
 - 三种空状态各构造一次并截图。
 ```
 
-![](/course-assets/01/img-01.png)
+![](/course-assets/01/img-11.png)
 
 ### （5）题面详情
 
@@ -1093,7 +1093,7 @@ C++：
 - 长代码块不撑破页面，可横向滚动。
 ```
 
-![](/course-assets/01/img-02.png)
+![](/course-assets/01/img-12.png)
 
 ### （6）代码编辑区
 
@@ -1128,7 +1128,7 @@ C++：
 - 判题中提交按钮保持禁用；全程零 console 异常。
 ```
 
-![](/course-assets/01/img-03.png)
+![](/course-assets/01/img-13.png)
 
 （7）提交与结果反馈
 【背景】点提交后，用户需要知道三件事：有没有在跑、结果是什么、哪几个测试点没过。
@@ -1191,7 +1191,7 @@ C++：
 - 触屏上能准确点中标签。
 ```
 
-![](/course-assets/01/img-04.png)
+![](/course-assets/01/img-14.png)
 
 ### （9）分栏布局与拖拽
 
@@ -1343,7 +1343,7 @@ C++：
 
 实现多学科后，或许题集会出现如图某学科不同章节脱离该学科加入并列题集的情况，此时需要修正
 
-![](/course-assets/01/img-05.jpg)
+![](/course-assets/01/img-15.jpg)
 
 提示词如下：
 
@@ -1395,7 +1395,7 @@ C++：
 
 修复后效果如下：
 
-![](/course-assets/01/img-06.jpg)
+![](/course-assets/01/img-16.jpg)
 
 ## 十二、语言服务
 
@@ -1410,7 +1410,6 @@ C++：
 2. 项目是否允许出现「一次构建步骤」——即用打包工具把一个 npm 包打成单个 js 文件，之后运行不再需要构建？
    这条很关键：CodeMirror 6 是纯 ESM，不打包无法用 <script> 引入。如果项目要求「所有文件手写、不许任何构建」，那我需要改用第 5 版或自写编辑器，你要提前说明。
 3. 现在有没有现成的主题令牌（CSS 变量）可以给高亮配色用？列出变量名。
-
 回答完这三条，等我确认再开始。
 
 # 技术方案（若前置判断通过）
@@ -1423,22 +1422,19 @@ C++：
 - @codemirror/lang-python
 - @codemirror/lang-cpp
 - @lezer/highlight
-
-打包成单个 ESM 文件放在本地静态目录，用动态 import() 加载。产物预期 500–700 KB（压缩后）。
-打包命令写在项目说明里，注明「这是一次性构建，运行时不需要任何构建工具」。
-
+用 esbuild 打包成单个 ESM 文件（editor-src/main.js → web/vendor/editor.js），放在本地静态目录，页面运行时用动态 import('./static/vendor/editor.js') 加载——注意动态 import 的路径必须带 ./ 前缀，裸路径会被浏览器当模块说明符直接失败。产物实测 516 KB（gzip 后 175 KB）。
+打包命令（npm run build）写在项目 README 里，注明「这是一次性构建，运行时不需要任何构建工具」。
 C 语言不单独引包，复用 lang-cpp 的语法（C 是 C++ 的子集语法），只在补全词表上区分。
 
 # 编辑器配置（逐项都要有）
 1. 基础能力：行号、当前行高亮、括号匹配、自动闭合括号、输入时自动缩进、选区绘制、撤销重做、Tab 缩进宽度 4、制表符宽度 4。
-2. 语言切换：切到 Python 用 lang-python，切到 C/C++ 用 lang-cpp，用 reconfigure 切换而不是重建编辑器。切换时不清空已写内容。
-3. 加载失败兜底：动态 import 失败时，回退到原生 textarea，并提示「编辑器没能加载，已回退到简易输入框」，功能不能因此失效。
-   注意：失败的动态 import 会被浏览器按 URL 记住，重试时必须换一个带参数的 URL（例如加 ?retry=1），否则重试时连请求都不发。
-4. 销毁：切换题目或离开页面时调 destroy()，不要泄漏 DOM 与监听。
+2. 语言切换：切到 Python 用 lang-python，切到 C/C++ 用 lang-cpp，用 Compartment.reconfigure 切换而不是重建编辑器。切换时不清空已写内容。
+3. 加载失败兜底：动态 import 失败时，自动带 ?retry=1 换 URL 重试一次（失败的动态 import 会被浏览器按 URL 记住，不换 URL 重试时连请求都不发），仍失败回退到原生 textarea，并提示「编辑器没能加载，已回退到简易输入框」，输入/草稿/提交在回退模式下照常工作。
+4. 销毁：切换题目或离开页面时调 destroy()，不要泄漏 DOM 与监听；切题后再切回不重复挂载。
+5. 与既有链路的集成：原生 textarea 保留为隐藏同步层，编辑器每次变化写回 textarea 并触发原有 input 事件，提交、字数、草稿存储、清空按钮全部沿用原逻辑，不为编辑器改造而改动判题、提交、结果展示的任何代码。
 
 # 语法高亮（这里要比默认实现多做一步）
 不要用 CodeMirror 自带的 defaultHighlightStyle —— 它的颜色写死在库里，不跟主题走，深色模式下会看不清。
-
 改用 HighlightStyle 自定义，颜色全部引用现有的 CSS 变量：
 - 注释 → 注释色，可加斜体
 - 关键字 → 关键字色
@@ -1449,42 +1445,43 @@ C 语言不单独引包，复用 lang-cpp 的语法（C 是 C++ 的子集语法�
 - 变量名 → 变量名色
 - 运算符 → 正文色或次一档
 - 类型名 → 关键字色
-
-两种语言各配一份 HighlightStyle，或者共用一份（由你判断，但要说明选择理由）。
+两种语言共用一份 HighlightStyle（两解析器输出的高亮标签集合相同，各配一份只是重复）。
+解析器不认识标准库名：内置名着色要按词表的 builtins 名单额外做一层标记，printf / cout / len 才有着色。
+标记与语法高亮 span 落在同一区间时会被嵌在内侧，内置名颜色规则要写成后代选择器（如 .cm-builtinName 及其后代）压过语法色。
 必须做成「浅色一套值、深色一套值」都能成立：切换主题后编辑器内所有 token 颜色立即变化，不需要刷新页面。
 
 # 自动补全（核心）
 配置形态：
-  autocompletion({
-    override: [completionSource],
-    activateOnTyping: true,     // 打字就弹
-    defaultKeymap: false        // 关掉默认键位，自己定义
-  })
-
+autocompletion({
+override: [completionSource],
+activateOnTyping: true,     // 打字就弹
+defaultKeymap: false        // 关掉默认键位，自己定义
+})
 completionSource 的形态：
-  - 用 matchBefore(/[A-Za-z_][A-Za-z_0-9]*/) 找当前正在输入的词
-  - 如果没匹配到，或者匹配到的是空区间且不是手动触发（Ctrl+Space），返回 null，不弹
-  - 返回 { from, options, validFor: /^[A-Za-z_][A-Za-z_0-9]*$/ }
-  - options 由两部分拼成：代码片段 + 关键词表，见下
+- 用 matchBefore(/[A-Za-z_][A-Za-z_0-9]*/) 找当前正在输入的词
+- 没匹配到时：仅在手动触发（Ctrl+Space）下从光标处起弹全量候选；匹配到空区间且非手动触发，返回 null 不弹
+- 返回 { from, options, validFor: /^[A-Za-z_][A-Za-z_0-9]*$/ }
+- options 由两部分拼成：代码片段 + 关键词表，见下
 
 候选来源（两类，缺一不可）：
 A. 代码片段：手写的模板，带占位符，插入后光标定位到第一个占位符。
-   Python 至少给：if、if/else、for-in、range 循环、while、def、class、try/except、主函数入口
-   C/C++ 至少给：for、if、while、主函数、#include 头文件
-   代码片段在候选列表里要能被看出来是片段（用 detail 字段标注为「代码片段」），不要和普通关键词混成一片。
+Python 至少给：if、if/else、for-in、range 循环、while、def、class、try/except、主函数入口
+C/C++ 至少给：for、if、while、主函数、#include 头文件
+代码片段在候选列表里要能被看出来是片段（用 detail 字段标注为「代码片段」），不要和普通关键词混成一片。
 B. 关键词表：每种语言两个数组，一个是该语言的关键字，一个是该语言的标准库常用名。
-   候选的 type 要区分开：标准库名里的函数标 function，其余标 keyword。判断依据用一个明确的名单，不要用 /^[a-z]+$/ 这种模糊规则。
+候选的 type 要区分开：标准库名里的函数标 function，其余标 keyword。判断依据用一个明确的名单，不要用 /^[a-z]+$/ 这种模糊规则。
 
 # 键位（必须按这个顺序实现，顺序错了 Tab 会失灵）
 Tab：
-  ① 如果上一次按键是 Esc，本次 Tab 不做任何事，返回 false（让焦点跳出编辑器）
-  ② 如果补全面板处于 active 状态，接受当前候选
-  ③ 如果当前行有缩进，按缩进单位整体增加
-  ④ 否则返回 false，焦点跳出
+① 如果上一次按键是 Esc，本次 Tab 不做任何事，返回 false（让焦点跳出编辑器）
+② 如果补全面板处于 active 状态，接受当前候选
+③ 如果当前行有缩进，按缩进单位整体增加
+④ 否则返回 false，焦点跳出
 Shift+Tab：选区或当前行反缩进
 Ctrl+Space（macOS 用 Cmd）：手动触发补全，允许空前缀
 ArrowDown / ArrowUp：仅在补全面板 active 时，在候选间移动
-Escape：关闭补全面板；记录一个「刚按过 Esc」的状态，供下一次 Tab 判断
+Escape：关闭补全面板；记录一个「刚按过 Esc」的状态，供下一次 Tab 判断（用捕获阶段监听，保证在任何键位处理之前）
+注意两个坑：① 片段占位符之间的 Tab 跳位与 Esc 关闭由 autocompletion 内置键位以最高优先级处理，不要自己再挂 snippetKeymap（它是 Facet，不能当扩展用）；② historyKeymap / defaultKeymap 是键位数组，必须包 keymap.of() 才能当扩展挂。
 
 # 禁止
 - 不做语义补全、类型推断、参数签名提示、自动导入
@@ -1496,7 +1493,7 @@ Escape：关闭补全面板；记录一个「刚按过 Esc」的状态，供下�
 
 # 完成前检查（每项贴实际结果）
 1. 断网状态下打开页面，编辑器能加载、能输入、能高亮、能补全。
-2. 三语言各贴一段真实代码，注释 / 字符串 / 关键字 / 数字 / 函数名着色正确；把 if 写进字符串、把 return 写进注释，不被染成关键字色。
+2. 三语言各贴一段真实代码，注释 / 字符串 / 关键字 / 数字 / 函数名 / 内置名着色正确；把 if 写进字符串、把 return 写进注释，不被染成关键字色。
 3. 在编辑器里输入 pr，弹窗出现；按 Tab 插入；再输入 pr 后按 Esc，弹窗关闭且不插入；接着按 Tab，焦点跳出编辑器而不是缩进。
 4. 有选区时按 Tab，整段缩进；Shift+Tab 还原；一次撤销能整体还原。
 5. Ctrl+Space 在空行上能弹出候选列表。
@@ -1525,72 +1522,26 @@ Escape：关闭补全面板；记录一个「刚按过 Esc」的状态，供下�
 
 # 文件结构（严格照这个，语言键不许改名）
 {
-  "version": 1,
-  "languages": {
-    "python": {
-      "label": "Python",
-      "keywords": ["if", "elif", "..."],
-      "builtins": ["print", "len", "..."],
-      "snippets": [ { "label": "if-else", "body": "if ${}:\n\t${}\nelse:\n\t${}" } ]
-    },
-    "c":   { "label": "C",   "keywords": [], "builtins": [], "snippets": [] },
-    "cpp": { "label": "C++", "keywords": [], "builtins": [], "snippets": [] }
-  }
+"version": 1,
+"languages": {
+"python": {
+"label": "Python",
+"keywords": ["if", "elif", "..."],
+"builtins": ["print", "len", "..."],
+"snippets": [ { "label": "if-else", "body": "if ${}:\n\t${}\nelse:\n\t${}" } ]
+},
+"c":   { "label": "C",   "keywords": [], "builtins": [], "snippets": [] },
+"cpp": { "label": "C++", "keywords": [], "builtins": [], "snippets": [] }
 }
-
+}
 语言键必须是 python / c / cpp，与 problems.json 里 languages 的取值完全一致，不许用 py、c++ 之类的别名。
 keywords 放语言关键字，builtins 放标准库常用名（如 print、len、printf、cout）。两者分开，因为候选要标不同类型。
 每个 snippet 的 body 用 ${} 表示占位符，换行写 \n，制表符写 \t。
 
 # 初始内容
-- 三种语言的关键字必须完整列全。Python 要含 match/case；C++ 要含 C++17 新增的。
+- 三种语言的关键字必须完整列全。Python 要含 match/case；C++ 要含 C++17 及之后标准新增的（concept、requires、consteval、constinit、co_await 等；C++17 本身没有新增保留字，不要硬凑）。
 - builtins 每种语言控制在 40 个以内，只收最常用的，不要贪多。
-- snippets 每种语言给 4 到 8 个：Python 给 if / if-else / for-in / while / def / class / try / 主函数入口；C 和 C++ 给 main / for / if / while。
-
-# 编辑器改造
-1. 用 fetch 读这个 JSON，不走打包。
-2. 加载失败时用一份内嵌兜底表（每种语言 10 个关键字 + 3 个片段），编辑器仍可用，console 警告一次，不弹窗、不白屏。
-3. 候选生成：snippets → type 为 snippet，detail 写「代码片段」；keywords → type 为 keyword；builtins → type 为 function。
-4. 三类同名时只留一个，优先级 snippet > builtin > keyword。
-5. 其余补全行为不变：打字即弹、Tab 接受、Esc 关闭、Ctrl+Space 手动触发。
-6. snippet 插入后光标落在第一个 ${} 内，Tab 依次往后跳，最后一个占位符之后 Tab 不卡住。
-
-# 禁止
-- 词表不允许在源码里再留一份。
-- JSON 里不许写注释。
-- 不因为加载失败就让编辑器不可用。
-
-# 完成后必须报给我
-1. 改动清单
-2. 三种语言各自的 keywords / builtins / snippets 数量，以及完整的 keywords 列表（我要逐个核对有没有漏）
-3. 把词表文件改名后再打开页面，确认走兜底路径且编辑器正常
-（2）创建改词表
-# 任务
-新建 content/completions.json，把自动补全用的词表放进去，编辑器改成运行时读取这个文件。
-
-# 文件结构（严格照这个，语言键不许改名）
-{
-  "version": 1,
-  "languages": {
-    "python": {
-      "label": "Python",
-      "keywords": ["if", "elif", "..."],
-      "builtins": ["print", "len", "..."],
-      "snippets": [ { "label": "if-else", "body": "if ${}:\n\t${}\nelse:\n\t${}" } ]
-    },
-    "c":   { "label": "C",   "keywords": [], "builtins": [], "snippets": [] },
-    "cpp": { "label": "C++", "keywords": [], "builtins": [], "snippets": [] }
-  }
-}
-
-语言键必须是 python / c / cpp，与 problems.json 里 languages 的取值完全一致，不许用 py、c++ 之类的别名。
-keywords 放语言关键字，builtins 放标准库常用名（如 print、len、printf、cout）。两者分开，因为候选要标不同类型。
-每个 snippet 的 body 用 ${} 表示占位符，换行写 \n，制表符写 \t。
-
-# 初始内容
-- 三种语言的关键字必须完整列全。Python 要含 match/case；C++ 要含 C++17 新增的。
-- builtins 每种语言控制在 40 个以内，只收最常用的，不要贪多。
-- snippets 每种语言给 4 到 8 个：Python 给 if / if-else / for-in / while / def / class / try / 主函数入口；C 和 C++ 给 main / for / if / while。
+- snippets：Python 给 9 个——if / if-else / for-in / for-range / while / def / class / try / 主函数入口；C 和 C++ 各给 6 个——main / for / if / while / #include 头文件，C 再加 printf、C++ 再加 cin-cout。
 
 # 编辑器改造
 1. 用 fetch 读这个 JSON，不走打包。
@@ -1610,4 +1561,5 @@ keywords 放语言关键字，builtins 放标准库常用名（如 print、len�
 2. 三种语言各自的 keywords / builtins / snippets 数量，以及完整的 keywords 列表（我要逐个核对有没有漏）
 3. 把词表文件改名后再打开页面，确认走兜底路径且编辑器正常
 ```
+![](/course-assets/01/img-10.jpg)
 以上即是本案例的全部内容，后续可走API接入AI自动出题总结、实现多专业学科、连接数据库、部署服务器方向
