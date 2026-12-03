@@ -30,7 +30,7 @@ docs/
 ├── courses/
 │   ├── index.md                  教程目录
 │   └── 01/index.md               教程正文
-├── public/course-assets/01/      正文配图（15 张）
+├── public/course-assets/01/      正文配图（27 张）
 └── .vitepress/config.mts         站点配置（base = /ai-build-pta/）
 .github/workflows/deploy.yml      推 main 自动构建并部署 GitHub Pages
 ```
